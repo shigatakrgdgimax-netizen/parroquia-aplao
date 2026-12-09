@@ -1,0 +1,3 @@
+/* Sección: Sacramentos */
+P.sacramentos=()=>{const s=D.sacramentos;return ph(s.titulo,s.sub)+`<div class="pg"><p>${esc(s.intro)}</p><div class="g2">${s.lista.map(x=>`<div class="card">${x.img?`<img class="pic" src="${esc(x.img)}" alt="" style="margin-bottom:10px">`:''}<div class="gi2">${esc(x.icono)}</div><h2>${esc(x.nombre)}</h2><ul class="r">${(x.req||[]).map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div>`).join('')}</div><div class="card c" style="margin-top:20px"><h2>${esc(s.cta.titulo)}</h2><p>${esc(s.cta.txt)}</p><a class="btn" href="index.html#separar">Separar fecha</a> <a class="btn s" href="contacto.html">Contáctanos</a></div></div>`};
+PAGE='sacramentos';boot();

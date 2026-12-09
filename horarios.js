@@ -1,0 +1,3 @@
+/* Sección: Horarios */
+P.horarios=()=>{const h=D.horarios;return ph('Horarios',h.subt)+`<div class="pg"><div class="card"><h2>Horarios de Misas</h2><p class="tag">Celebraciones Eucarísticas</p><table>${ln(h.misas)}</table></div><br><div class="card"><h2>Horarios de Confesión</h2><table>${ln(h.confesion)}</table></div><br><div class="card"><h2>Horarios de Secretaría</h2><p class="tag">Atención administrativa</p><table>${ln(h.secretaria)}</table></div><br><h2>Atención Pastoral</h2><p class="tag">Horarios de atención de los sacerdotes</p><div class="g2">${h.pastoral.map(p=>`<div class="card"><h3>${esc(p.cargo)}</h3>${p.lineas.map(l=>`<p>${esc(l)}</p>`).join('')}</div>`).join('')}</div><p><b>Nota:</b> ${esc(h.nota)}</p></div>`};
+PAGE='horarios';boot();
